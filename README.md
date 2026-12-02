@@ -37,7 +37,7 @@ Shipping something every week. Shipped > Perfect.
 <div align="center">
   <a href="https://commit-history.com/wajahatkarim3">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://commit-history.com/embed/wajahatkarim3?theme=dark" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/wajahatkarim3?theme=light" />
       <img alt="wajahatkarim3's commit history" src="https://commit-history.com/embed/wajahatkarim3" />
     </picture>
   </a>
